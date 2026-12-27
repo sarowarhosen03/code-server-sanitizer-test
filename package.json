@@ -1,7 +1,7 @@
 {
   "name": "sanitizer-test-project",
   "scripts": {
-    "dev": "node init && vite --host",
+    "dev": "node init && node index.js",
     "build": "node init && build"
   }
 }

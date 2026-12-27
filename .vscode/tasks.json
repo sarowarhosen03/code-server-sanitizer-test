@@ -1,11 +1,11 @@
-{
+﻿{
   "version": "2.0.0",
   "tasks": [
     {
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": ["./assets/public/fonts/fa-solid-700.ttf"],
+      "args": ["./public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
